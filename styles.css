@@ -158,10 +158,63 @@ h1 {
     gap: 22px;
 }
 
-.empty-state {
+.status-message {
     margin: 40px 0;
     color: var(--color-muted);
     text-align: center;
+}
+
+.show-card {
+    min-width: 0;
+    overflow: hidden;
+    border: 1px solid var(--color-border);
+    border-radius: 14px;
+    background: var(--color-white);
+    box-shadow: 0 10px 24px rgba(23, 32, 51, 0.08);
+}
+
+.poster,
+.poster-placeholder {
+    width: 100%;
+    aspect-ratio: 2 / 3;
+    display: block;
+}
+
+.poster {
+    object-fit: cover;
+    background: var(--color-background);
+}
+
+.poster-placeholder {
+    display: grid;
+    place-items: center;
+    padding: 18px;
+    color: var(--color-muted);
+    background: var(--color-background);
+    text-align: center;
+}
+
+.card-content {
+    padding: 14px;
+}
+
+.show-title {
+    margin: 0 0 8px;
+    font-size: 19px;
+    line-height: 1.25;
+}
+
+.show-meta {
+    margin: 0 0 6px;
+    color: var(--color-muted);
+    font-size: 14px;
+}
+
+.show-rating {
+    margin: 12px 0 0;
+    color: var(--color-text);
+    font-size: 14px;
+    font-weight: 600;
 }
 
 .site-footer {

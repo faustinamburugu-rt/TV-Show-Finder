@@ -9,6 +9,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
+    <script src="src/app.js" defer></script>
 </head>
 <body>
     <header class="site-header">
@@ -24,23 +25,25 @@
             <h1 id="pageTitle">Find a show to watch</h1>
             <p class="intro">Search for a series and discover what to watch next.</p>
 
-            <div class="search-controls">
-                <label class="visually-hidden" for="showSearch">TV show name</label>
+            <form class="search-controls" id="searchForm" role="search">
+                <label class="visually-hidden" for="searchInput">TV show name</label>
                 <input
-                    id="showSearch"
+                    id="searchInput"
                     name="query"
                     type="search"
                     placeholder="Try Friends or The Office"
                     autocomplete="off"
                 >
-                <button class="search-button" type="button">Search</button>
-            </div>
+                <button class="search-button" type="submit">Search</button>
+            </form>
         </section>
 
         <section class="results-section" aria-labelledby="resultsHeading">
             <h2 id="resultsHeading">Search results</h2>
-            <div class="show-grid" aria-label="TV show results"></div>
-            <p class="empty-state">Your show results will appear here.</p>
+            <p class="status-message" id="statusMessage" role="status" aria-live="polite">
+                Search for a show to get started.
+            </p>
+            <div class="show-grid" id="showResults" aria-label="TV show results"></div>
         </section>
     </main>
 
