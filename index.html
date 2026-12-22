@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A clean, simple TV show finder layout.">
+    <title>TV Show Finder</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="site-header">
+        <a class="brand" href="#" aria-label="TV Show Finder home">
+            <span class="brand-icon" aria-hidden="true">TV</span>
+            <span>Show<span class="brand-accent">Finder</span></span>
+        </a>
+    </header>
+
+    <main class="page-content">
+        <section class="search-section" aria-labelledby="pageTitle">
+            <p class="eyebrow">YOUR NEXT FAVORITE SHOW STARTS HERE</p>
+            <h1 id="pageTitle">Find a show to watch</h1>
+            <p class="intro">Search for a series and discover what to watch next.</p>
+
+            <div class="search-controls">
+                <label class="visually-hidden" for="showSearch">TV show name</label>
+                <input
+                    id="showSearch"
+                    name="query"
+                    type="search"
+                    placeholder="Try Friends or The Office"
+                    autocomplete="off"
+                >
+                <button class="search-button" type="button">Search</button>
+            </div>
+        </section>
+
+        <section class="results-section" aria-labelledby="resultsHeading">
+            <h2 id="resultsHeading">Search results</h2>
+            <div class="show-grid" aria-label="TV show results"></div>
+            <p class="empty-state">Your show results will appear here.</p>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>Find your next favorite show.</p>
+        <a
+            href="https://www.figma.com/design/uTdl4ZghACpQSml1WHyrYX/Tv-show-finder-wireframe?node-id=0-1&amp;t=F7gnabpc0IWkbG2B-1"
+            target="_blank"
+            rel="noopener noreferrer"
+        >View the wireframe in Figma</a>
+    </footer>
+</body>
+</html>

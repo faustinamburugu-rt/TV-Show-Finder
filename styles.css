@@ -1,0 +1,247 @@
+:root {
+    --color-accent: #ff4d67;
+    --color-background: #f6f7fb;
+    --color-text: #172033;
+    --color-white: #ffffff;
+    --color-muted: #778195;
+    --color-border: #e8ebf2;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    min-width: 320px;
+    min-height: 100vh;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    color: var(--color-text);
+    background: var(--color-background);
+    font-family: "Outfit", sans-serif;
+}
+
+button,
+input {
+    font: inherit;
+}
+
+.site-header {
+    min-height: 76px;
+    display: flex;
+    align-items: center;
+    padding: 0 clamp(20px, 7vw, 104px);
+    background: var(--color-white);
+    border-bottom: 1px solid var(--color-border);
+}
+
+.brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    color: var(--color-text);
+    font-size: 21px;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.brand-icon {
+    width: 40px;
+    height: 40px;
+    display: grid;
+    place-items: center;
+    border-radius: 12px;
+    color: var(--color-white);
+    background: var(--color-accent);
+    font-size: 14px;
+    letter-spacing: 0.03em;
+}
+
+.brand-accent {
+    color: var(--color-accent);
+}
+
+.page-content {
+    width: min(1120px, 100%);
+    flex: 1;
+    margin: 0 auto;
+    padding: 0 24px;
+}
+
+.search-section {
+    padding: clamp(52px, 8vw, 90px) 0 54px;
+    text-align: center;
+}
+
+.eyebrow {
+    margin: 0 0 12px;
+    color: var(--color-accent);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.13em;
+}
+
+h1,
+h2,
+p {
+    margin-top: 0;
+}
+
+h1 {
+    margin-bottom: 10px;
+    font-size: clamp(34px, 5vw, 52px);
+    line-height: 1.1;
+}
+
+.intro {
+    margin-bottom: 26px;
+    color: var(--color-muted);
+    font-size: 17px;
+}
+
+.search-controls {
+    width: min(680px, 100%);
+    display: flex;
+    gap: 10px;
+    margin: 0 auto;
+    padding: 7px;
+    border: 1px solid var(--color-border);
+    border-radius: 14px;
+    background: var(--color-white);
+}
+
+.search-controls:focus-within {
+    border-color: var(--color-accent);
+    outline: 3px solid rgba(255, 77, 103, 0.15);
+}
+
+.search-controls input {
+    min-width: 0;
+    flex: 1;
+    padding: 0 14px;
+    border: 0;
+    outline: 0;
+    color: var(--color-text);
+    background: transparent;
+    font-size: 16px;
+}
+
+.search-controls input::placeholder {
+    color: var(--color-muted);
+}
+
+.search-button {
+    min-height: 44px;
+    padding: 0 20px;
+    border: 0;
+    border-radius: 9px;
+    color: var(--color-white);
+    background: var(--color-accent);
+    font-weight: 600;
+}
+
+.results-section {
+    min-height: 240px;
+    padding: 30px 0 64px;
+    border-top: 1px solid var(--color-border);
+}
+
+.results-section h2 {
+    margin: 0 0 28px;
+    font-size: 25px;
+}
+
+.show-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.empty-state {
+    margin: 40px 0;
+    color: var(--color-muted);
+    text-align: center;
+}
+
+.site-footer {
+    padding: 20px 24px;
+    color: var(--color-muted);
+    background: var(--color-white);
+    border-top: 1px solid var(--color-border);
+    font-size: 13px;
+    text-align: center;
+}
+
+.site-footer p {
+    margin: 0;
+}
+
+.site-footer a {
+    display: inline-block;
+    margin-top: 8px;
+    color: var(--color-accent);
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.site-footer a:hover {
+    text-decoration: underline;
+}
+
+.visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    clip-path: inset(50%);
+}
+
+@media (max-width: 900px) {
+    .show-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 640px) {
+    .site-header {
+        min-height: 66px;
+        padding: 0 18px;
+    }
+
+    .brand {
+        font-size: 19px;
+    }
+
+    .page-content {
+        padding: 0 16px;
+    }
+
+    .search-section {
+        padding-top: 54px;
+    }
+
+    .intro {
+        font-size: 15px;
+    }
+
+    .search-controls {
+        gap: 5px;
+    }
+
+    .search-controls input {
+        padding: 0 9px;
+        font-size: 14px;
+    }
+
+    .search-button {
+        padding: 0 13px;
+    }
+
+    .show-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 14px;
+    }
+}
