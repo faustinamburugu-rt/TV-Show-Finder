@@ -36,10 +36,16 @@
                 >
                 <button class="search-button" type="submit">Search</button>
             </form>
+            <p class="results-count" id="resultsCount" aria-live="polite"></p>
         </section>
 
         <section class="results-section" aria-labelledby="resultsHeading">
-            <h2 id="resultsHeading">Search results</h2>
+            <div class="results-heading">
+                <h2 id="resultsHeading">Search results</h2>
+                <button class="sort-button" id="sortButton" type="button" disabled>
+                    Sort by rating
+                </button>
+            </div>
             <p class="status-message" id="statusMessage" role="status" aria-live="polite">
                 Search for a show to get started.
             </p>
